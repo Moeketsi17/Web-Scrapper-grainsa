@@ -8,8 +8,8 @@ from bs4 import BeautifulSoup
 from urllib.parse import urljoin, urlparse
 from datetime import datetime
 
-BASE_URL = "https://www.grainsa.co.za"
-START_PATH = "/farmer-development"
+BASE_URL = ""
+START_PATH = "/"
 
 # Months to scrape
 MONTHS = ["January", "February", "March", "April", "May", "June"]
