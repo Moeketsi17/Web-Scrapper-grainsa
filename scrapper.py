@@ -11,13 +11,11 @@ from datetime import datetime
 BASE_URL = ""
 START_PATH = "/"
 
-# Months to scrape
+
 MONTHS = ["January", "February", "March", "April", "May", "June"]
 YEAR = "2025"
 
-# -------------------------------
-# Helper functions
-# -------------------------------
+
 
 def fetch(url):
     print("Fetching:", url)
@@ -37,11 +35,9 @@ def format_date(date_str):
     except ValueError:
         return date_str
 
-# -------------------------------
-# Main scraper loop per month
-# -------------------------------
+
 for TARGET_MONTH in MONTHS:
-    TARGET_SLUG = f"{TARGET_MONTH[:3]}-{YEAR}"  # e.g. "Jan-2025"
+    TARGET_SLUG = f"{TARGET_MONTH[:3]}-{YEAR}"  
     OUT_DIR = f"export_{TARGET_MONTH.lower()}_articles"
 
     os.makedirs(OUT_DIR, exist_ok=True)
